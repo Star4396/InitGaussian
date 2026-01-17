@@ -1,0 +1,4 @@
+# ninja log v5
+0	10893	1740744921523633619	/home/lab929/ynr/InitGaussian/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/simple_knn.o	bbf4538b26d5441e
+0	17863	1740744928487780202	/home/lab929/ynr/InitGaussian/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/ext.o	2654eb55ba8bb15f
+1	43917	1740744954544328659	/home/lab929/ynr/InitGaussian/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/spatial.o	1753eef5407b2a12

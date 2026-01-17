@@ -1,0 +1,15 @@
+diffusers
+einops
+gradio>=3.13.2
+imageio
+imageio-ffmpeg
+numpy==1.26.4
+opencv-python
+omegaconf
+torch==2.0.1
+torchvision==0.15.2
+open-clip-torch==2.7.0
+scipy==1.13.1
+transformers==4.27.1
+tqdm
+xformers==0.0.22

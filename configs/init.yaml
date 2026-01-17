@@ -1,0 +1,49 @@
+seed: 0
+
+negative_prompt: "ugly, bad anatomy, blurry, pixelated obscure, unnatural colors, poor lighting, dull, and unclear, cropped, lowres, low quality, artifacts, duplicate, morbid, mutilated, poorly drawn face, deformed, dehydrated, bad proportions"
+outdir: outputs
+
+### Training
+# guidance scale
+max_guidance_scale: 20
+min_guidance_scale: 12
+# guidance loss weights (0 to disable)
+lambda_sd: 0.1
+# training batch size per iter
+batch_size: 1
+iters: 700
+t_sampling: [0.02, 0.98]
+# prob to invert background color during training (0 = always black, 1 = always white)
+invert_bg_prob: 0.5
+
+### Gaussian splatting
+num_pts: 6000
+sh_degree: 0
+position_lr_init: 0.001
+position_lr_final: 0.000005
+position_lr_delay_mult: 0.02
+position_lr_max_steps: 400
+feature_lr: 0.006
+opacity_lr: 0.05
+scaling_lr: 0.005
+rotation_lr: 0.001
+percent_dense: 0.01
+density_start_iter: 0
+density_end_iter: 3000
+densification_interval: 60
+opacity_reset_interval: 500
+densify_grad_threshold: 0.01
+render_resolution: 512
+
+### Camera
+H: 800
+W: 800
+elevation: 0
+# training camera radius
+radius: 2.5
+# training camera fovy
+fovy: 49.1
+# training camera min elevation
+min_ver: -30
+# training camera max elevation
+max_ver: 30
